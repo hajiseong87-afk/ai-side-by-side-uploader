@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Side by Side Uploader</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">AI Side by Side Uploader</div>
+  <nav>
+    <a href="index.html" aria-current="page">Home · 소개</a>
+    <a href="privacy.html">Privacy · 개인정보</a>
+    <a href="terms.html">Terms · 이용약관</a>
+  </nav>
+  <div class="lang"><a href="#en">English</a> | <a href="#ko">한국어</a></div>
+</header>
+<main>
+<section class="lang-block" id="en" lang="en">
+<h1>AI Side by Side Uploader</h1>
+<p class="meta">A private publishing tool for one channel owner. Last updated: 21 December 2026.</p>
+<h2>What it does</h2>
+<p>AI Side by Side Uploader is a small desktop program that runs only on its owner's own computer. It is not a public service: there is no sign-up, and it does not access anyone else's YouTube account.</p>
+<ul>
+<li><strong>Uploads the owner's own videos to the owner's own YouTube channels.</strong> The owner makes the videos (scripts, narration, slides, captions). The tool uploads each finished video with its title, description, tags, custom thumbnail and caption file. Videos are uploaded as private by default; the owner can choose a scheduled publish time.</li>
+<li><strong>Reads public YouTube data</strong> (search results, public video statistics and channel subscriber counts) to decide which topics to cover each week.</li>
+<li><strong>May later read the owner's own channel analytics</strong> (read-only) to see how the owner's videos perform. This is not used yet.</li>
+</ul>
+<p>The channels it publishes to belong to the same owner: "AI Side by Side" (English, hands-on AI video-making tutorials), "AI한테 다 맡겼다" (Korean, AI automation experiments) and a planned Japanese channel (space and history explainers).</p>
+<h2>Google and YouTube data</h2>
+<p>This app uses YouTube API Services. Sign-in uses Google OAuth. The access tokens are stored only on the owner's PC. No data is sold or shared. Details: <a href="privacy.html">Privacy Policy</a>.</p>
+<table>
+<tr><th>Scope</th><th>Why it is needed</th></tr>
+<tr><td><code>https://www.googleapis.com/auth/youtube.upload</code></td><td>Upload the owner's own video files to the owner's own channels (<code>videos.insert</code>) and set their custom thumbnails (<code>thumbnails.set</code>).</td></tr>
+<tr><td><code>https://www.googleapis.com/auth/youtube.force-ssl</code></td><td>Upload caption (subtitle) files for those videos (<code>captions.insert</code> requires this scope), confirm which channel the sign-in belongs to before uploading (<code>channels.list</code> with <code>mine=true</code>), and read public YouTube data for topic research (<code>search.list</code>, <code>videos.list</code>, <code>channels.list</code>).</td></tr>
+<tr><td><code>https://www.googleapis.com/auth/yt-analytics.readonly</code></td><td><strong>Not used yet.</strong> Only if added later: read view and audience reports for the owner's own channels. This page will be updated before it is added.</td></tr>
+</table>
+<p>By using this app you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. See also the <a href="http://www.google.com/policies/privacy">Google Privacy Policy</a> and our <a href="terms.html">Terms of Service</a>.</p>
+<p>You can remove this app's access at any time on your Google Account permissions page: <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> (Google security settings: <a href="https://security.google.com/settings/security/permissions">security.google.com/settings/security/permissions</a>).</p>
+<h2>Contact</h2>
+<p><a href="mailto:hajiseong87@gmail.com">hajiseong87@gmail.com</a></p>
+</section>
+
+<section class="lang-block" id="ko" lang="ko">
+<h1>AI Side by Side Uploader (한국어)</h1>
+<p class="meta">채널 소유자 한 사람이 쓰는 개인용 업로드 도구입니다. 마지막 수정: 2026년 12월 21일.</p>
+<h2>하는 일</h2>
+<p>AI Side by Side Uploader는 소유자 본인의 컴퓨터에서만 돌아가는 작은 데스크톱 프로그램입니다. 일반에 공개된 서비스가 아니며, 가입 절차가 없고, 다른 사람의 YouTube 계정에는 접근하지 않습니다.</p>
+<ul>
+<li><strong>소유자가 만든 영상을 소유자 본인의 YouTube 채널에 올립니다.</strong> 영상(대본·내레이션·화면·자막)은 소유자가 만듭니다. 이 도구는 완성된 영상을 제목·설명·태그·맞춤 썸네일·자막 파일과 함께 올립니다. 기본은 비공개 업로드이고, 소유자가 공개 예약 시각을 정할 수 있습니다.</li>
+<li><strong>공개된 YouTube 데이터</strong>(검색 결과, 공개 영상 통계, 채널 구독자 수)를 읽어 매주 어떤 주제를 다룰지 정합니다.</li>
+<li><strong>나중에 소유자 본인 채널의 분석 자료를 읽을 수 있습니다</strong>(읽기 전용). 아직은 쓰지 않습니다.</li>
+</ul>
+<p>올리는 채널은 모두 같은 소유자의 채널입니다: "AI Side by Side"(영어, 직접 해보는 AI 영상 만들기 강좌), "AI한테 다 맡겼다"(한국어, AI 자동화 실험), 그리고 준비 중인 일본어 채널(우주·역사 해설).</p>
+<h2>Google·YouTube 데이터</h2>
+<p>이 앱은 YouTube API 서비스를 사용합니다. 로그인은 Google OAuth로 합니다. 접근 토큰은 소유자의 PC에만 저장됩니다. 어떤 데이터도 팔거나 남과 공유하지 않습니다. 자세한 내용: <a href="privacy.html#ko">개인정보처리방침</a>.</p>
+<table>
+<tr><th>권한(스코프)</th><th>필요한 이유</th></tr>
+<tr><td><code>https://www.googleapis.com/auth/youtube.upload</code></td><td>소유자가 만든 영상 파일을 소유자 본인의 채널에 올리고(<code>videos.insert</code>) 맞춤 썸네일을 지정합니다(<code>thumbnails.set</code>).</td></tr>
+<tr><td><code>https://www.googleapis.com/auth/youtube.force-ssl</code></td><td>그 영상의 자막 파일을 올리고(<code>captions.insert</code>는 이 권한이 필요), 올리기 전에 로그인한 채널이 맞는지 확인하며(<code>channels.list</code>, <code>mine=true</code>), 주제 조사를 위해 공개된 YouTube 데이터를 읽습니다(<code>search.list</code>, <code>videos.list</code>, <code>channels.list</code>).</td></tr>
+<tr><td><code>https://www.googleapis.com/auth/yt-analytics.readonly</code></td><td><strong>아직 쓰지 않습니다.</strong> 나중에 추가할 경우에만: 소유자 본인 채널의 조회·시청자 보고서를 읽습니다. 추가하기 전에 이 페이지를 먼저 고칩니다.</td></tr>
+</table>
+<p>이 앱을 쓰면 <a href="https://www.youtube.com/t/terms">YouTube 서비스 약관</a>을 따르는 데 동의하는 것입니다. <a href="http://www.google.com/policies/privacy">Google 개인정보처리방침</a>과 <a href="terms.html#ko">이용약관</a>도 함께 확인해 주세요.</p>
+<p>Google 계정의 권한 페이지에서 언제든 이 앱의 접근을 끊을 수 있습니다: <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> (Google 보안 설정: <a href="https://security.google.com/settings/security/permissions">security.google.com/settings/security/permissions</a>).</p>
+<h2>연락처</h2>
+<p><a href="mailto:hajiseong87@gmail.com">hajiseong87@gmail.com</a></p>
+</section>
+</main>
+<footer>
+  <p><a href="index.html">Home</a> · <a href="privacy.html">Privacy Policy / 개인정보처리방침</a> · <a href="terms.html">Terms of Service / 이용약관</a></p>
+  <p><a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> · <a href="http://www.google.com/policies/privacy">Google Privacy Policy</a> · <a href="https://security.google.com/settings/security/permissions">Google security settings (revoke access)</a></p>
+  <p class="small">This app uses YouTube API Services. It is not made, endorsed or sponsored by YouTube or Google. · 이 앱은 YouTube API 서비스를 사용합니다. YouTube·Google이 만들거나 보증·후원하지 않습니다.</p>
+</footer>
+</body>
+</html>
